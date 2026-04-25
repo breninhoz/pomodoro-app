@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    background: #121212;
+    color: white;
+    text-align: center;
+    font-family:'Poppins', sans-serif;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.circle {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: auto;
+    background: transparent;
+}
+
+svg {
+    transform: rotate(-90deg);
+    overflow: visible;
+    background: transparent;
+}
+
+circle {
+    fill: none;
+    stroke-width: 10;
+}
+
+.bg {
+    stroke: #333;
+}
+
+.progress {
+    stroke: #00ff88;
+    stroke-dasharray: 565;
+    stroke-dashoffset: 0;
+    transition: stroke-dashoffset 1s linear;
+    filter: drop-shadow(0 0 8px #00ff88);
+}
+
+.buttons button {
+    margin: 10px;
+    padding: 12px 18px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #1e1e1e;
+    color: white;
+    transition: all 0.2s ease;
+}
+
+.buttons button:hover {
+    background: #00ff88;
+    color: black;
+    transform: scale(1.1);
+}
+
+.buttons button:active {
+    transform: scale(0.95);
+}
+
+.time {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1);
+    font-size: 36px;
+    font-weight: 500;
+    transition: transform 0.2s ease;
+}
+
+body.foco {
+    background: #121212;
+}
+
+body.pausa {
+    background: #0f2027;
+}
+
+.config {
+    margin-top: 20px;
+}
+
+.config input {
+    width: 80px;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+}
+
+.config button {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
